@@ -171,6 +171,31 @@ const O = {
       const m = build(v, u, { code: (b) => 0.72 - b.y / h * 0.75 + (hash(b.x, b.y, b.z) - 0.5) * 0.45 }); g.add(m); return { m, i, h }; });
     g.tick = (t) => { g.rotation.set(0.24, -0.55 + 0.12 * Math.sin(TAU * t), 0); g.position.y = -7; bars.forEach(({ m, i, h }) => { m.position.y = 0.6 - h * 0.22 * (0.5 - 0.5 * Math.cos(TAU * (t - i * 0.09))); }); }; return g;
   },
+  // one core, every module plugged into it
+  modules(u) {
+    const g = new Group(), base = new Vox(), core = new Vox(), P = [[-9, -9], [0, -9], [9, -9], [-9, 0], [9, 0], [-9, 9], [0, 9], [9, 9]];
+    const K = ['#c94f46', '#e9e4d8', '#5fa03a', '#d9a441', '#45c4e8', '#8a5fd0', '#e58a3c', '#4a6fd6'];
+    base.box(-12, -2, -12, 12, -1, 12, (x, y, z) => pick(x, y, z, ['#2a3140', '#242a38', '#303849']));
+    for (let i = -8; i <= 8; i++) for (const k of [-9, 0, 9]) { base.set(i, -1, k, '#7fb4ff', { g: 0.85, code: 0 }); base.set(k, -1, i, '#7fb4ff', { g: 0.85, code: 0 }); }
+    const f = (b) => 0.08 + (b.x * 0.5 - b.z * 0.4) * 0.03 + (hash(b.x, b.y, b.z) - 0.5) * 0.6;
+    g.add(build(base, u, { code: (b) => b.y < -1 ? 0.4 + (hash(b.x, b.y, b.z) - 0.5) * 0.6 : 0.1 }));
+    core.box(-2, 0, -2, 2, 6, 2, '#5b9bff', { g: 0.55, code: 1 }); const cm = build(core, u, { fly: (b) => b.y === 6 && hash(b.x, b.z) > 0.4 ? [b.x * 0.6, 11, b.z * 0.6] : null }); g.add(cm);
+    const mods = P.map(([x, z], i) => { const v = new Vox(), h = 2 + Math.floor(hash(i, 3) * 3); v.box(x - 2, 0, z - 2, x + 2, h, z + 2, (a, b, c) => b === h ? '#b9bcc0' : (b % 2 && (a + c) % 2) ? '#ffe49a' : K[i]); const m = build(v, u, { code: f }); g.add(m); return m; });
+    g.tick = (t) => { g.rotation.set(0.55, -0.72 + 0.12 * Math.sin(TAU * t), 0); mods.forEach((m, i) => { m.position.y = 0.9 * Math.max(0, Math.sin(TAU * (t - i / 8))); }); }; return g;
+  },
+  // two phones, two systems
+  phones(u) {
+    const g = new Group(), A = ['#ff5d73', '#ffd25e', '#5ab8ff', '#6fe08c', '#b98aff', '#ff9a3d', '#45e0e8', '#ff6fa3'];
+    const phone = (shell, seed, cut) => { const v = new Vox(); v.box(-6, -12, 0, 6, 12, 1, shell);
+      for (const x of [-6, 6]) for (const y of [-12, 12]) for (const z of [0, 1]) v.del(x, y, z);
+      v.box(-5, -11, 2, 5, 11, 2, (x, y) => y > 3 ? '#1d3a2a' : '#152820'); cut(v);
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) v.box(-4 + c * 3, 1 - r * 3, 3, -3 + c * 3, 2 - r * 3, 3, A[(r * 3 + c + seed) % 8], { g: 0.3, code: hash(r, c, seed) > 0.8 ? 1 : 0 });
+      v.box(-4, 5, 3, 3, 8, 3, (x, y) => y < 5 + ((x + 5 + seed) % 4) ? '#c8f547' : '#24482f', { g: 0.2, code: 0 });
+      const f = (b) => 0.02 + (b.x * 0.5 + b.y * 0.4) * 0.045 + (hash(b.x + seed, b.y, b.z) - 0.5) * 0.55;
+      return build(v, u, { code: f, fly: (b) => b.z < 2 && b.y > 2 && f(b) > 0.42 && hash(b.y, b.x, seed) > 0.6 ? [6, 9, -4] : null }); };
+    const a = phone('#e6e8ea', 0, (v) => v.box(-1, 10, 3, 1, 10, 3, '#050607')), b = phone('#3a4148', 3, (v) => v.set(0, 10, 3, '#050607'));
+    g.add(a, b); g.tick = (t) => { const s = Math.sin(TAU * t); g.rotation.set(0.12, -0.36 + 0.10 * s, 0); a.position.set(-8, 0.7 * s, 2); b.position.set(8, -0.7 * s, -2); a.rotation.y = 0.10; b.rotation.y = -0.08; }; return g;
+  },
   // the way in
   portal(u) {
     const g = new Group(), v = new Vox(), p = new Vox(), ob = ['#2a1b45', '#1d1231', '#352457'];
