@@ -1,51 +1,28 @@
-<h1 align="center"></h1>
+<a href="https://karim3l.github.io/Karim3l/">
+  <img src="assets/world.webp" width="100%" alt="A block world at night. The name KARIM floats over a valley that turns into falling green code. Product Owner, digital and e-commerce, with a full-stack culture, Paris. Click to walk in." />
+</a>
 
 <p align="center">
-  Product Owner Digital & E-Commerce - Full-stack culture - Paris, France
-</p>
-
-<p align="center">
-  <a href="https://gitkarim.fr">Portfolio</a> -
-  <a href="mailto:contact@gitkarim.fr">Email</a> -
+  <a href="https://karim3l.github.io/Karim3l/"><b>Walk through it in 3D</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/karim-el/">LinkedIn</a>
 </p>
 
----
-
-### About
-
 I help turn product ideas into clear, usable digital products.
 
-My work sits between product strategy, UX, delivery, and technical execution: defining the need, shaping the roadmap, writing clear specs, coordinating delivery, testing, and improving with data.
-
-### Focus
-
-- Product ownership for web, e-commerce, CMS, and marketplace projects
-- Backlog, roadmap, user stories, acceptance criteria, and functional testing
-- UX/UI thinking with a practical full-stack understanding
-- Shipping useful products with clean scope and measurable outcomes
-
-### Stack
-
-`Product Owner` `E-Commerce` `UX/UI` `Jira` `Confluence` `Symfony` `PHP` `React` `Next.js` `TypeScript` `Python` `SQL` `Tailwind CSS`
-
-### Selected Work
-
-| Project | Scope |
-| --- | --- |
-| [futudurable](https://futudurable.com/) | Press / CMS platform with editorial workflows and SEO structure |
-| [Snikk AI](https://snikkai.com/) | Sports analytics product with prediction and dashboard concepts |
-| [Easy Parts Store](https://easypartsgermany.fr/) | E-commerce platform with vehicle search, payments, and catalog workflows |
-
-### GitHub
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Karim3l&show_icons=true&theme=github_dark&hide_border=true&title_color=22C55E&icon_color=22C55E" alt="Karim3l GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karim3l&layout=compact&theme=github_dark&hide_border=true&title_color=22C55E" alt="Karim3l top languages" />
+<p>
+  <a href="https://karim3l.github.io/Karim3l/#product"><img src="assets/product.jpg" width="32.6%" alt="Product" /></a>
+  <a href="https://karim3l.github.io/Karim3l/#delivery"><img src="assets/delivery.jpg" width="32.6%" alt="Delivery" /></a>
+  <a href="https://karim3l.github.io/Karim3l/#uxui"><img src="assets/uxui.jpg" width="32.6%" alt="UX/UI" /></a>
+  <a href="https://karim3l.github.io/Karim3l/#fullstack"><img src="assets/fullstack.jpg" width="32.6%" alt="Full-stack" /></a>
+  <a href="https://karim3l.github.io/Karim3l/#data"><img src="assets/data.jpg" width="32.6%" alt="Data" /></a>
+  <a href="https://karim3l.github.io/Karim3l/#enter"><img src="assets/enter.jpg" width="32.6%" alt="Enter" /></a>
 </p>
 
----
+- **Product**: ownership for web, e-commerce, CMS, and marketplace projects, from the need to the roadmap
+- **Delivery**: backlog, clear specs, user stories, acceptance criteria, functional testing
+- **UX/UI**: clear, usable interfaces, designed with a practical full-stack understanding
+- **Full-stack**: `Symfony` `PHP` `React` `Next.js` `TypeScript` `Python` `SQL` `Tailwind CSS`
+- **Data**: clean scope, measurable outcomes, and improvement with data
+- **Tools**: `Jira` `Confluence`
 
-<p align="center">
-  <sub>Building practical digital products with product clarity and technical discipline.</sub>
-</p>
+<sub>Every block, texture and glyph is generated in code with three.js: no image textures, no 3D models. <a href="scene/scene.src.js">Read the source</a>.</sub>
