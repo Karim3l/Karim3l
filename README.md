@@ -1,4 +1,4 @@
-<h1 align="center">Karim Elfengour</h1>
+<h1 align="center"></h1>
 
 <p align="center">
   Product Owner Digital & E-Commerce - Full-stack culture - Paris, France
