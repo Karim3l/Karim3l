@@ -1,28 +1,15 @@
-<a href="https://karim3l.github.io/Karim3l/">
-  <img src="assets/world.webp" width="100%" alt="A block world at night. The name KARIM floats over a valley that turns into falling green code. Product Owner, digital and e-commerce, with a full-stack culture, Paris. Click to walk in." />
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/karim-el/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/hero-still.webp"><img src="cards/hero.webp" width="98.6%" alt="Karim El, Paris. Product Owner, digital and e-commerce, with a full-stack culture. Define the need and the roadmap, deliver clear specs and tested work, measure outcomes that count."></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#product"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/product-still.webp"><img src="cards/product.webp" width="49%" alt="Product: web, e-commerce, CMS and marketplaces, from the need to the roadmap"></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#delivery"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/delivery-still.webp"><img src="cards/delivery.webp" width="49%" alt="Delivery: specs, user stories, acceptance criteria, functional testing"></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#uxui"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/uxui-still.webp"><img src="cards/uxui.webp" width="49%" alt="UX/UI: clear, usable interfaces, designed to be built"></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#fullstack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/fullstack-still.webp"><img src="cards/fullstack.webp" width="49%" alt="Full-stack: Symfony, PHP, React, Next.js, TypeScript, Python, SQL, Tailwind CSS"></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#data"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/data-still.webp"><img src="cards/data.webp" width="49%" alt="Data: ship, measure, improve"></picture></a>
+  <a href="https://karim3l.github.io/Karim3l/#enter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/enter-still.webp"><img src="cards/enter.webp" width="49%" alt="Enter: walk through my block world in 3D"></picture></a>
+</p>
 
 <p align="center">
-  <a href="https://karim3l.github.io/Karim3l/"><b>Walk through it in 3D</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/karim-el/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/karim-el/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://karim3l.github.io/Karim3l/">Walk through it in 3D</a> &nbsp;·&nbsp;
+  <a href="cards/cards.src.js">How it is made</a>
 </p>
-
-I help turn product ideas into clear, usable digital products.
-
-<p>
-  <a href="https://karim3l.github.io/Karim3l/#product"><img src="assets/product.jpg" width="32.6%" alt="Product" /></a>
-  <a href="https://karim3l.github.io/Karim3l/#delivery"><img src="assets/delivery.jpg" width="32.6%" alt="Delivery" /></a>
-  <a href="https://karim3l.github.io/Karim3l/#uxui"><img src="assets/uxui.jpg" width="32.6%" alt="UX/UI" /></a>
-  <a href="https://karim3l.github.io/Karim3l/#fullstack"><img src="assets/fullstack.jpg" width="32.6%" alt="Full-stack" /></a>
-  <a href="https://karim3l.github.io/Karim3l/#data"><img src="assets/data.jpg" width="32.6%" alt="Data" /></a>
-  <a href="https://karim3l.github.io/Karim3l/#enter"><img src="assets/enter.jpg" width="32.6%" alt="Enter" /></a>
-</p>
-
-- **Product**: ownership for web, e-commerce, CMS, and marketplace projects, from the need to the roadmap
-- **Delivery**: backlog, clear specs, user stories, acceptance criteria, functional testing
-- **UX/UI**: clear, usable interfaces, designed with a practical full-stack understanding
-- **Full-stack**: `Symfony` `PHP` `React` `Next.js` `TypeScript` `Python` `SQL` `Tailwind CSS`
-- **Data**: clean scope, measurable outcomes, and improvement with data
-- **Tools**: `Jira` `Confluence`
-
-<sub>Every block, texture and glyph is generated in code with three.js: no image textures, no 3D models. <a href="scene/scene.src.js">Read the source</a>.</sub>

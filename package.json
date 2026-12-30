@@ -1,6 +1,7 @@
 {
   "private": true,
   "type": "module",
-  "scripts": { "build": "esbuild scene/main.src.js --bundle --format=esm --minify --legal-comments=eof --outfile=scene/world.js" },
+  "scripts": { "build": "esbuild scene/main.src.js --bundle --format=esm --minify --legal-comments=eof --outfile=scene/world.js",
+    "build:cards": "esbuild cards/cards.src.js --bundle --format=esm --minify --legal-comments=eof --outfile=cards/cards.js" },
   "devDependencies": { "esbuild": "^0.28.2", "three": "0.188.0" }
 }

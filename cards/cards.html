@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>Profile cards</title>
+<style>
+@font-face{font-family:P;src:url(../scene/pixelify.woff2);font-weight:400 700}@font-face{font-family:T;src:url(../scene/vt323.woff2)}
+*{margin:0;box-sizing:border-box;font-variant-ligatures:none!important}html,body{background:transparent}
+#card{position:relative;overflow:hidden;border-radius:26px;color:#fff;font:36px/1.02 T}
+#card::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgb(255 255 255/.13)}
+canvas{position:absolute;inset:0}.x{position:absolute;inset:0;padding:32px 38px 26px;display:flex;flex-direction:column}
+h2{font:500 66px/1 P;margin-bottom:12px}.x p{color:rgb(255 255 255/.8);white-space:pre-line}.x b{margin-top:auto;font:500 54px/1 P;color:var(--hot)}
+.hero{font-size:42px}.hero .x{padding:58px 70px 52px}.hero h2{font-size:122px;margin:6px 0 16px}.hero hr{border:0;height:2px;background:rgb(255 255 255/.3);margin:auto 0 34px;width:860px}
+.hero dl{display:flex;gap:46px}.hero dt{font:500 58px/1 P;margin-bottom:8px}.hero dd{font-size:34px;color:rgb(255 255 255/.8);white-space:nowrap}
+</style><div id="card"><div class="x"></div></div>
+<script type="module">
+import {card} from './cards.js';
+const C={
+ hero:{w:1660,h:600,object:'bust',hot:'#3dff86',ink:'#01240f',bg:['#00581f','#0a9a3c'],at:[.80,.47],size:26,dist:94,clear:.60,rain:1.5,bloom:.2,
+  html:`<p>Karim El, Paris</p><h2>Product Owner</h2><p>Digital and e-commerce, with a full-stack culture</p><hr><dl><div><dt>Define</dt><dd>the need, the roadmap</dd></div><div><dt>Deliver</dt><dd>clear specs, tested work</dd></div><div><dt>Measure</dt><dd>outcomes that count</dd></div></dl>`},
+ product:{object:'island',hot:'#ff9a3d',ink:'#2b1200',bg:['#160d06','#43230b'],dist:76,at:[.79,.60],t:['Product','Web, e-commerce,\nCMS, marketplaces','Roadmap']},
+ delivery:{object:'chest',hot:'#ffd257',ink:'#2a1e00',bg:['#14110a','#3f3410'],dist:69,at:[.77,.585],t:['Delivery','Specs, user stories,\nacceptance criteria','Tested']},
+ uxui:{object:'screen',hot:'#ff6fa3',ink:'#2d0616',bg:['#170911','#461430'],dist:69,at:[.765,.48],t:['UX/UI','Interfaces designed\nto be built','Usable']},
+ fullstack:{object:'stack',hot:'#4fe3f0',ink:'#00222a',bg:['#06131a','#0b3a47'],dist:80,at:[.79,.52],t:['Full-stack','Symfony, PHP, React,\nNext.js, TypeScript,\nPython, SQL, Tailwind','Buildable']},
+ data:{object:'bars',hot:'#3dff9a',ink:'#00260f',bg:['#05140d','#0a4029'],dist:66,t:['Data','Ship, measure,\nimprove','Measured']},
+ enter:{object:'portal',hot:'#b98aff',ink:'#16062e',bg:['#0e0818','#33185e'],dist:72,t:['Enter','Walk through\nmy block world','In 3D']}};
+const el=document.getElementById('card'),x=el.querySelector('.x');
+window.setup=async n=>{const o={w:830,h:344,at:[.79,.5],size:18,...C[n]};el.className=n;el.style.cssText=`width:${o.w}px;height:${o.h}px;--hot:${o.hot}`;
+ x.innerHTML=o.html||`<h2>${o.t[0]}</h2><p>${o.t[1]}</p>${o.t[2]?`<b>${o.t[2]}</b>`:''}`;
+ await document.fonts.load('60px P');await document.fonts.load('30px T');window.draw=card(el,o);draw(0);return[o.w,o.h]};
+const q=new URLSearchParams(location.search).get('c');if(q){await setup(q);const f=n=>{draw(n/6000%1);requestAnimationFrame(f)};f(0)}
+window.ready=1;
+</script>
